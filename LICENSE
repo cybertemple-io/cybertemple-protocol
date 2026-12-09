@@ -1,0 +1,24 @@
+CyberTemple Protocol — Verification Notice & Trademark Policy
+Copyright (c) 2026 CyberTemple Contributors.
+
+1. Verified Smart Contract Sources
+Individual Solidity source files in this repository retain the exact SPDX
+license headers published and verified on Ethereum Mainnet (Etherscan), Base
+(Basescan), and Arbitrum One (Arbiscan), together with upstream third-party
+interface notices (OpenZeppelin, Chainlink VRF v2.5, LayerZero V2), so that
+anyone may independently compile, audit, run the Foundry verification test
+suite, and reproduce onchain bytecode without restriction.
+
+2. Trademark, Brand Identity & Anti-Impersonation Reservation
+No trademark, trade dress, or brand rights are granted by this repository.
+The names "CyberTemple", "Cyber Temple", official logos, domain identities
+(cybertemple.io and cybertemple.eth.limo), and proprietary off-repository
+application interfaces and localized creative works remain All Rights Reserved
+by CyberTemple Contributors. You may not use CyberTemple's name, marks, or
+branding to endorse, promote, or impersonate the official protocol or operate
+misleading or phishing interfaces.
+
+3. No Warranty
+THE SOFTWARE AND DOCUMENTATION ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.

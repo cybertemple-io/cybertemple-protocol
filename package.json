@@ -1,0 +1,35 @@
+{
+  "name": "cybertemple-protocol",
+  "version": "1.0.0",
+  "description": "CyberTemple onchain smart contracts and Foundry verification suite across Ethereum L1, Base L2, and Arbitrum One L2.",
+  "homepage": "https://cybertemple.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cybertemple-io/cybertemple-protocol.git"
+  },
+  "keywords": [
+    "cybertemple",
+    "blockchain-raffle",
+    "chainlink-vrf",
+    "layerzero-v2",
+    "erc721",
+    "base",
+    "arbitrum",
+    "ethereum",
+    "foundry",
+    "cyber-zen"
+  ],
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test -vv",
+    "test:unit": "forge test --match-path \"test/unit/*\" -vv",
+    "test:fuzz": "forge test --match-path \"test/fuzz/*\" -vv",
+    "test:invariant": "forge test --match-path \"test/invariant/*\" -vv",
+    "test:integration": "forge test --match-path \"test/integration/*\" -vv",
+    "test:gas": "forge test --match-path \"test/gas/*\" --gas-report"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "@openzeppelin/contracts-v4": "npm:@openzeppelin/contracts@4.9.3"
+  }
+}

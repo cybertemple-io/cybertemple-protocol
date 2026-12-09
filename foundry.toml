@@ -1,0 +1,27 @@
+[profile.default]
+src = "."
+test = "test"
+out = "out"
+libs = ["node_modules"]
+cache_path = "cache_forge"
+optimizer = true
+optimizer_runs = 1
+via_ir = true
+bytecode_hash = "none"
+cbor_metadata = false
+solc_version = "0.8.34"
+fs_permissions = [{ access = "read", path = "./" }]
+
+remappings = [
+  "@openzeppelin/contracts/=node_modules/@openzeppelin/contracts-v4/",
+  "@openzeppelin5/=node_modules/@openzeppelin/contracts/",
+  "@layerzero-v2/=contracts/interfaces/"
+]
+
+[fuzz]
+runs = 256
+
+[invariant]
+runs = 128
+depth = 64
+fail_on_revert = false
